@@ -3,3 +3,31 @@
     padding: 0;
     box-sizing: border-box;
 }
+
+
+:root {
+    --red-color: #E3646E;
+    --purple-color: #BB72E9;
+    --blue-color: #3996DB;
+    --green-color: #82BC4F;
+    --yellow-color: #EABD5F;
+
+    --text-color-gray100: #E2E4E9;
+    --text-color-gray200: #C0C4CE;
+    --text-color-gray300: #878EA1;
+    --text-color-gray400: #292C34;
+    --text-color-gray500: #16181D;
+    --text-color-gray600: #0D0E11;
+
+    --font-family-1: "Asap", sans-serif;
+    --text-lg-1: 700 56px/120% var(--font-family-1);
+    --text-md-1: 700 24px/120% var(--font-family-1);
+    --text-sm-1: 700 16px/120% var(--font-family-1);
+    --font-family-2: "Inconsolata", sans-serif;
+    --text-subtitle-2: 400 20px/120% var(--font-family-2);
+    --font-family-3: "Maven Pro", sans-serif;
+    --text-md-3: 400 16px/140% var(--font-family-3);
+    --text-sm-3: 400 14px/140% var(--font-family-3);
+
+
+}
