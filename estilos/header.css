@@ -1,0 +1,12 @@
+#foto-de-perfil {
+    figure {
+  position: relative;
+  width: fit-content; /* Garante que a largura do figure se ajuste à imagem */
+ }
+ figcaption {
+  position: absolute;
+  bottom: 0; /* Coloca o ícone na parte inferior do figure */
+  right: 0; /* Coloca o ícone na parte direita do figure */
+  transform: translate(10%, 5%); /* Ajusta a posição para fora da borda */
+}
+}
