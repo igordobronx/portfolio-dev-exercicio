@@ -10,3 +10,73 @@
   transform: translate(10%, 5%); /* Ajusta a posição para fora da borda */
 }
 }
+
+
+#foto-de-perfil {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
+}
+
+#introducao {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.texto-robotico {
+  padding-top: 56px;
+  margin-bottom: 8px;
+  font: var(--text-subtitle-2);
+  color: var(--text-color-gray200);
+}
+
+.titulo-lg {
+  padding-bottom: 20px;
+  font: var(--text-lg-1);
+  color: var(--text-color-gray100);
+}
+
+.texto-sm {
+  font: var(--text-sm-3);
+  color: var(--text-color-gray300);
+}
+
+header {
+  background-image: url('../arquivos/backgrounds/Background_Intro.png');
+}
+
+#linguagens-de-programacao {
+  display: flex; /* Mude de grid para flex para um layout mais simples e centralizado */
+  justify-content: center; /* Centraliza os itens na horizontal */
+  flex-wrap: wrap; /* Permite que os itens quebrem para a próxima linha em telas pequenas */
+  gap: 16px; /* Adiciona espaço entre os botões */
+  margin-top: 80px;
+  margin-bottom: 94px;
+}
+
+
+.linguagem {
+  background-color: var(--text-color-gray400);
+  border-radius: 100px;
+  display: flex;
+  align-items: center;
+  color: var(--text-color-gray200);
+  padding: 8px 16px; /*espaçamento interno*/
+
+  img {
+    height: 20px;
+    width: 20px;
+
+  }
+  p {
+    font: var(--text-md-3);
+  }
+
+}
+
+#nome-vermelho {
+  color: var(--red-color);
+}
