@@ -1,0 +1,51 @@
+main {
+    background-image: url('../arquivos/backgrounds/Background_Contacts.png');
+}
+
+#textos-alinhados {
+    text-align: center;
+    padding-top: 72px;
+    margin-bottom: 56px;
+    gap: 8px;
+}
+
+.caixas {
+  background-color: var(--text-color-gray400);
+  
+  
+  border-radius: 10px;
+  padding: 16px 16px 24px 16px;
+  display: block;
+  
+
+
+  img {
+    width: 100%;
+    height: auto;
+    margin-bottom: 16px;
+    border-radius: 4px;
+  }
+
+}
+
+#titulo-pequeno {
+    font: var(--text-sm-1);
+    color: var(--text-color-gray100);
+    margin-bottom: 8px;
+    
+}
+
+#paragrafo-pequeno {
+    font: var(--text-sm-3);
+    color: var(--text-color-gray200);
+}
+
+#galeria-projetos {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  max-width: 70%; 
+  margin: 0 auto; /* Centraliza o bloco na página */
+  padding: 0 20px; /* Adiciona um padding nas laterais para telas menores */
+  padding-bottom: 144px; /* Adiciona um espaço abaixo da galeria */
+}
