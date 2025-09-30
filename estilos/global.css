@@ -56,3 +56,8 @@ header {
 aside {
     background-color: var(--text-color-gray600);
 }
+
+
+footer {
+    background-image: url('../arquivos/backgrounds/Background_Contacts.png');
+}

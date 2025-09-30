@@ -1,5 +1,5 @@
 main {
-    background-image: url('../arquivos/backgrounds/Background_Contacts.png');
+    background-color: var(--text-color-gray500);
 }
 
 #textos-alinhados {

@@ -1,0 +1,62 @@
+.texto-robotico-2 {
+    font: var(--text-subtitle-2);
+    color: var(--purple-color);
+}
+
+.redes-sociais {
+    display: flex;
+    flex-direction: column;
+    margin: 0 auto;
+    
+    width: 320px;
+    gap: 16px;
+}
+
+.social-link {
+    background-color: var(--text-color-gray400);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 10px;
+
+    padding: 14px 10px; /*espaçamento deixando mais grosso */ 
+
+}
+
+#texto-pequeno4 {
+    font: var(--text-sm-3);
+    text-decoration: none;
+    color: var(--text-color-gray200);
+}
+
+.social-link img:last-child{
+    margin-left:auto;
+    width: 20px;
+    height: 20px;
+    margin-right: 15px;
+    fill: var(--blue-color);
+
+
+}
+
+.social-link img:first-child {
+    width: 24px;
+    height: 24px;
+    margin-right: 12px;
+    margin-left: 10px;
+}
+
+footer {
+    /* Adiciona espaçamento grande acima e abaixo do conteúdo do footer */
+    padding-top: 96px; 
+    padding-bottom: 96px;
+    
+    /* Garante que o footer ocupe 100% da largura */
+    width: 100%;
+}
+
+#textos-alinhados2 {
+    text-align: center;
+    margin-bottom: 48px;
+    gap: 8px;
+}
