@@ -1,0 +1,18 @@
+.galeria-trabalhos {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    padding-bottom: 120px;
+
+    figure {
+        border: solid;
+        color: var(--text-color-gray500);
+        padding: 20px;
+        border-radius: 12px;
+
+        img {
+            padding-bottom: 20px;
+        }
+    }
+
+}
